@@ -40,8 +40,10 @@ podman run --pod=postgresql-pod -v /home/ambrish/postgres-cluster-on-minikube/po
 # 7 After adding all 3 servers 
 ![postgres-server-added](https://github.com/a4ambrish/king-of-kubernetes/assets/16659736/1a09dda0-1a32-4ee8-8a4a-35dd202836ba)
 
+# 8 Verify ports are accessible from the host machine using command netstat -tunlp
+![image](https://github.com/a4ambrish/king-of-kubernetes/assets/16659736/66b49739-7305-475a-a0a5-b36589803d48)
 
-# 8 Verify directory structure of each postgres instance 
+# 9 Verify directory structure of each postgres instance 
 
 
 ```
