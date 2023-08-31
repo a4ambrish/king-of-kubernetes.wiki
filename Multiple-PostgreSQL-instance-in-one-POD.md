@@ -4,6 +4,7 @@
 ```
 podman pod create --name postgresql-pod -p 9876:80 -p 15432:5432 -p 15433:5433 -p 15434:5434
 ```
+![postgres-cluster-1](https://github.com/a4ambrish/king-of-kubernetes/assets/16659736/eafa776f-4331-4858-9064-b6a1b8818293)
 
 
 ```
@@ -27,6 +28,13 @@ podman run --pod=postgresql-pod -v /home/ambrish/postgres-cluster-on-minikube/po
 podman run --pod=postgresql-pod -v /home/ambrish/postgres-cluster-on-minikube/postgres-data-3:/var/lib/postgresql/data:Z -e POSTGRES_PASSWORD=postgres -e POSTGRES_USER=postgres -e PGPORT=5434 --name db3 -d postgres
 ```
 
+![pgadmin-home](https://github.com/a4ambrish/king-of-kubernetes/assets/16659736/20e9604a-7a69-4031-83a5-fb3849a5112c)
+
+
+![postgres-registration](https://github.com/a4ambrish/king-of-kubernetes/assets/16659736/43111158-aaad-480d-a5f7-0bf9d9562203)
+
+
+![postgres-server-added](https://github.com/a4ambrish/king-of-kubernetes/assets/16659736/1a09dda0-1a32-4ee8-8a4a-35dd202836ba)
 
 
 
