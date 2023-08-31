@@ -32,7 +32,7 @@ podman run --pod=postgresql-pod -v /home/ambrish/postgres-cluster-on-minikube/po
 
 
 
-
+```
 ├── postgres-data-1
 │   ├── base
 │   ├── global
@@ -110,4 +110,4 @@ podman run --pod=postgresql-pod -v /home/ambrish/postgres-cluster-on-minikube/po
 │   └── postmaster.pid
 └── treeoutput.txt
 
-
+```
